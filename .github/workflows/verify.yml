@@ -11,5 +11,6 @@ jobs:
         with:
           node-version: '22'
       - run: node --input-type=module --check < scripts/main.js
-      - run: cmp scripts/main.js scripts/main-1.0.3.js
+      - run: cmp scripts/main.js scripts/main-1.0.4.js
+      - run: cmp styles/artisan.css styles/artisan-1.0.4.css
       - run: node --test tests/*.test.mjs

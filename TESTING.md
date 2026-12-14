@@ -27,3 +27,6 @@ Connect a player and active GM; complete native short rest and long rest as the 
 
 ### 1.0.3 request transport regression
 From a separate player account perform two consecutive Short Rests, then Long Rest and repeated identical Artisan actions. Check no 'Invalid operation' whisper or rest approval. Start a craft that requires approval, verify its payload and that it remains in Approvals. Verify two queued requests retain independent payloads and no request is replayed on an unrelated Actor update. Test nonce-only legacy updates. No failed historical actions are replayed by this update.
+
+### 1.0.4 GM project controls
+Start an Iron Shield project from a player, approve if needed, then GM Dashboard > Projects. Add progress at zero downtime; verify exact progress and no budget deduction. Set progress to zero and duration; test pause/resume and standard Crafting Check. Force Complete on a second project; verify normal quantity, consumed escrow, no second gold charge, no masterwork, no duplicate output on repeated click. Cancel a separate project and check material refund but no gold refund. Test missing result link and occupied modification slot. Test player requests cannot call GM operations. Source tests are not a live Foundry session.
