@@ -1,8 +1,8 @@
 {
   "id": "averis-artisan-system",
   "title": "Averis — Artisan System",
-  "description": "Averis Artisan System — automatic rest synchronization without approval requests; normal crafting approvals preserved.",
-  "version": "1.0.2",
+  "description": "Averis Artisan System — reliable player request transport and automatic rest synchronization without GM approval.",
+  "version": "1.0.3",
   "compatibility": {
     "minimum": "14",
     "maximum": "14"
@@ -19,7 +19,7 @@
     ]
   },
   "esmodules": [
-    "scripts/main-1.0.2.js"
+    "scripts/main-1.0.3.js"
   ],
   "styles": [
     "styles/artisan.css"
@@ -31,5 +31,5 @@
   ],
   "url": "https://github.com/Daikaze/Crafting",
   "manifest": "https://raw.githubusercontent.com/Daikaze/Crafting/v14/module.json",
-  "download": "https://github.com/Daikaze/Crafting/archive/refs/heads/v1.0.2-v14.zip"
+  "download": "https://github.com/Daikaze/Crafting/archive/refs/heads/v1.0.3-v14.zip"
 }

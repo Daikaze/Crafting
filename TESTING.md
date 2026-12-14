@@ -24,3 +24,6 @@ Run source-only Node tests with `node --test tests/*.mjs`. These are not a Found
 
 ### 1.0.2 rest regression
 Connect a player and active GM; complete native short rest and long rest as the player in both Smart and Manual Approval modes. Verify no modRest entry is created, selection unlocks, long-rest charges restore and meals reset, and a pending crafting request remains. Restart GM with old pending modRest requests; verify only those entries are removed without replay. Check GM-initiated rests too. Source tests do not replace multiplayer testing.
+
+### 1.0.3 request transport regression
+From a separate player account perform two consecutive Short Rests, then Long Rest and repeated identical Artisan actions. Check no 'Invalid operation' whisper or rest approval. Start a craft that requires approval, verify its payload and that it remains in Approvals. Verify two queued requests retain independent payloads and no request is replayed on an unrelated Actor update. Test nonce-only legacy updates. No failed historical actions are replayed by this update.
