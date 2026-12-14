@@ -21,3 +21,6 @@ Use a cloned world. Export GM backup from Settings and create a Foundry world ba
 | Performance | Measure load and scene FPS with module disabled/enabled; no measured benchmark included. |
 
 Run source-only Node tests with `node --test tests/*.mjs`. These are not a Foundry runtime simulation. No automatic restoration of a GM database backup: use a complete Foundry world backup when inventory consistency matters.
+
+### 1.0.2 rest regression
+Connect a player and active GM; complete native short rest and long rest as the player in both Smart and Manual Approval modes. Verify no modRest entry is created, selection unlocks, long-rest charges restore and meals reset, and a pending crafting request remains. Restart GM with old pending modRest requests; verify only those entries are removed without replay. Check GM-initiated rests too. Source tests do not replace multiplayer testing.
